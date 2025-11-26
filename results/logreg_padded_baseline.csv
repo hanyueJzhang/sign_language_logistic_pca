@@ -1,0 +1,2 @@
+model,accuracy,train_time_sec,dims
+baseline_padded,0.6866982710540993,42.36557579040527,1024
